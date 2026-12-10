@@ -1,15 +1,127 @@
+// Brand tokens for the shared UI pieces. Theme-dependent colors stay in global.css custom properties.
 $apc-blue: #003366;
 $apc-gold: #f2a900;
-$mobile-breakpoint: 768px;
+$apc-gold-hover: #ffbd2e;
+$ink: #0f172a;
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 1rem;
+$tap-size: 44px;
 
-.apc-banner {
-  background: linear-gradient(90deg, #001f3f 0%, $apc-blue 50%, #001f3f 100%);
-  color: $apc-gold;
-  padding: 0.55rem 1rem;
-  text-align: center;
-  font-size: 0.8rem;
+@mixin tap-target {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: $tap-size;
+}
+
+.btn {
+  @include tap-target;
+  gap: $space-sm;
+  padding: 0 1.25rem;
+  border: 1px solid var(--input-border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  border-bottom: 1px solid rgba(242, 169, 0, 0.35);
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    border-color: var(--link);
+  }
+
+  &--primary {
+    background: $apc-gold;
+    border-color: $apc-gold;
+    color: $ink;
+
+    &:hover {
+      background: $apc-gold-hover;
+      border-color: $apc-gold-hover;
+    }
+  }
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+  margin-bottom: $space-md;
+}
+
+.pill {
+  @include tap-target;
+  padding: 0 1rem;
+  border: 1px solid var(--input-border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    border-color: var(--link);
+  }
+
+  &.is-active {
+    background: $apc-gold;
+    border-color: $apc-gold;
+    color: $ink;
+  }
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: $space-xs 0.75rem;
+    border-radius: 999px;
+    background: var(--surface-alt);
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+}
+
+.status {
+  display: inline-block;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+
+  &--done {
+    background: $apc-gold;
+    color: $ink;
+  }
+
+  &--ongoing {
+    border: 1px solid var(--input-border);
+    color: var(--text);
+  }
+}
+
+.legacy-badge {
+  margin-top: 1.25rem;
+  padding: $space-md;
+  border-radius: 8px;
+  background: $apc-blue;
+  color: #ffffff;
+
+  strong {
+    display: block;
+    margin-bottom: $space-xs;
+    color: $apc-gold;
+    font-family: var(--font-head);
+  }
+
+  p {
+    margin: 0;
+    font-size: var(--text-sm);
+  }
 }

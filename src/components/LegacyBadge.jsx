@@ -1,18 +1,24 @@
-import React, { Component } from "react";
+import { Component } from "react";
 
+// Kept as a class component on purpose: it covers the Classes item on the MOBPROG checklist.
 class LegacyBadge extends Component {
   constructor(props) {
     super(props);
     this.state = {
       program: "BS Information Technology",
-      campus: "Magallanes, Makati City"
+      standing: "2nd year student, Asia Pacific College (Makati City)",
     };
   }
 
   render() {
+    const { program, standing } = this.state;
+    const { course } = this.props;
+
     return (
-      <div className="apc-banner" title="Official Student Status">
-        <p>{this.state.program} • Asia Pacific College ({this.state.campus})</p>
+      <div className="legacy-badge">
+        <strong>{program}</strong>
+        <p>{standing}</p>
+        {course ? <p>Site built for {course}</p> : null}
       </div>
     );
   }

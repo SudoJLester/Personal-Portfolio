@@ -1,18 +1,32 @@
-import React from "react";
+import { useContext } from "react";
+import { ThemeContext } from "../context/ThemeContext";
 
-function ProjectCard({ project, onViewDetails }) {
+function ProjectCard({ id, title, category, description, stack, isCompleted, onViewDetails }) {
+  const { theme } = useContext(ThemeContext);
+
+  // Inline style because the accent depends on both project status and the live theme.
+  const ongoingAccent = theme === "dark" ? "#7fa6d6" : "#003366";
+  const cardStyle = { borderLeft: `4px solid ${isCompleted ? "#f2a900" : ongoingAccent}` };
+
   return (
-    <div className="project-card">
-      <h3>{project.title}</h3>
-      <p className="course-tag">Subject: {project.course}</p>
-      <p className="tech-list">Tech: {project.techStack.join(", ")}</p>
-      <p className={project.isCompleted ? "status-done" : "status-ongoing"}>
-        {project.isCompleted ? "Completed" : "Ongoing APC Project"}
-      </p>
-      <button className="details-btn" onClick={() => onViewDetails(project)}>
-        View Details
+    <article className="project-card" style={cardStyle}>
+      <div className="project-head">
+        <h3>{title}</h3>
+        <span className={isCompleted ? "status status--done" : "status status--ongoing"}>
+          {isCompleted ? "Completed" : "Ongoing"}
+        </span>
+      </div>
+      <p className="project-meta">{category}</p>
+      <p>{description}</p>
+      <ul className="tag-list" aria-label={`Tools used in ${title}`}>
+        {stack.map((tool) => (
+          <li key={tool}>{tool}</li>
+        ))}
+      </ul>
+      <button type="button" className="btn" aria-label={`See highlights for ${title}`} onClick={() => onViewDetails(id)}>
+        See highlights
       </button>
-    </div>
+    </article>
   );
 }
 
