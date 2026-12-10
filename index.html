@@ -2,13 +2,24 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my-react-app</title>
-    <script type="module" crossorigin src="/assets/index-DIa94iBS.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-C9kb0app.css">
+    <meta name="description" content="Lester Jimeno, 2nd year BSIT student at Asia Pacific College. Profile, skills, picture gallery, and guestbook." />
+    <title>JL.dev | Lester Jimeno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <script>
+      // Apply the saved theme before React loads so the page never flashes the wrong colors.
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("jl-dev-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/Personal-Portfolio/assets/index-CuET5uIU.js"></script>
+    <link rel="stylesheet" crossorigin href="/Personal-Portfolio/assets/index-DRxdUUti.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
+    <div id="modal-root"></div>
   </body>
 </html>
