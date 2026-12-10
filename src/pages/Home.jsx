@@ -122,11 +122,23 @@ function Home() {
         </aside>
       </div>
 
-      {activeProject && (
+            {activeProject && (
         <Modal title={activeProject.title} onClose={closeProject}>
           <p className="project-meta">
             {activeProject.category}, {activeProject.isCompleted ? "completed" : "ongoing"}
           </p>
+          {activeProject.embedUrl && (
+            <div className="video-embed">
+              <iframe
+                src={activeProject.embedUrl}
+                title={`${activeProject.title} video preview`}
+                width="560"
+                height="314"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+          )}
           <ul className="highlight-list">
             {activeProject.highlights.map((highlight) => (
               <li key={highlight}>{highlight}</li>
@@ -134,6 +146,7 @@ function Home() {
           </ul>
         </Modal>
       )}
+
     </>
   );
 }
