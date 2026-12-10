@@ -1,7 +1,7 @@
 export const profile = {
   name: "Lester Jimeno",
   subtitle: "2nd Year BSIT Student at Asia Pacific College (Makati City)",
-  avatar: `${import.meta.env.BASE_URL}images/placeholder-avatar.svg`,
+  avatar: `${import.meta.env.BASE_URL}images/pfp.png`,
   tags: ["Music", "Night Owl", "PC Building", "Mobile Phone Repair"],
   about: [
     "Second-year Bachelor of Science in Information Technology student at Asia Pacific College, focused on web programming, cloud infrastructure, and building practical software projects.",
@@ -12,7 +12,7 @@ export const profile = {
 export const contacts = [
   { icon: "mail", label: "Email", value: "jpjimeno@student.apc.edu.ph", href: "mailto:jpjimeno@student.apc.edu.ph" },
   { icon: "pin", label: "Location", value: "Taguig, Philippines" },
-  { icon: "code", label: "GitHub", value: "github.com/Lestercoding", href: "https://github.com/Lestercoding" },
+  { icon: "code", label: "GitHub", value: "github.com/SudoJLester", href: "https://github.com/SudoJLester" },
   { icon: "link", label: "LinkedIn", value: "linkedin.com/in/jl-jimeno", href: "https://www.linkedin.com/in/jl-jimeno/" },
 ];
 
@@ -103,21 +103,5 @@ export const projects = [
       "Structured repository workflow with clean modular file organization",
     ],
   },
-  {
-    id: "after-effects",
-    title: "Adobe After Effects Motion Project",
-    category: "Media & Post-Production",
-    isCompleted: true,
-    description: "Motion graphics, keyframe animation, and compositing edit produced in Adobe After Effects.",
-    stack: ["After Effects", "Premiere Pro", "Motion Graphics"],
-    projectUrl: "https://www.facebook.com/reel/2327700767757737/",
-    linkLabel: "Sample Work",
-    highlights: [
-      "Keyframe timing, motion transitions, and visual effects compositing in After Effects",
-      "Audio sync, color finishing, and export workflow for social video playback",
-    ],
-  },
-
-
 
 ];
