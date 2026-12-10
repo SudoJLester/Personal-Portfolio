@@ -63,9 +63,18 @@ function Home() {
   return (
     <>
       <section className="profile-hero" aria-labelledby="profile-name">
-        <div className="profile-banner" />
+        <div
+          className="profile-banner"
+          style={profile.banner ? { backgroundImage: `url(${profile.banner})` } : undefined}
+        />
         <div className="profile-head">
-          <img className="avatar" src={profile.avatar} alt="Placeholder avatar with the initials JL" width="120" height="120" />
+          <img
+            className="avatar"
+            src={profile.avatar}
+            alt="Portrait of Lester Jimeno"
+            width="120"
+            height="120"
+          />
           <div>
             <h1 id="profile-name">{profile.name}</h1>
             <p className="profile-subtitle muted">{profile.subtitle}</p>

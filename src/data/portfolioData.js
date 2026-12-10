@@ -2,6 +2,7 @@ export const profile = {
   name: "Lester Jimeno",
   subtitle: "2nd Year BSIT Student at Asia Pacific College (Makati City)",
   avatar: `${import.meta.env.BASE_URL}images/pfp.png`,
+  banner: `${import.meta.env.BASE_URL}images/banner.jpg`,
   tags: ["Music", "Night Owl", "PC Building", "Mobile Phone Repair"],
   about: [
     "Second-year Bachelor of Science in Information Technology student at Asia Pacific College, focused on web programming, cloud infrastructure, and building practical software projects.",
