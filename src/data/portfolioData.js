@@ -75,4 +75,18 @@ export const projects = [
       "Fault isolation and part replacement on mobile phones",
     ],
   },
+  {
+    id: "after-effects",
+    title: "Adobe After Effects Motion Project",
+    category: "Media & Post-Production",
+    isCompleted: true,
+    description: "Motion graphics, keyframe animation, and compositing edit produced in Adobe After Effects.",
+    stack: ["After Effects", "Premiere Pro", "Motion Graphics"],
+    embedUrl: "https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2327700767757737%2F&show_text=false&width=560&t=0",
+    highlights: [
+      "Keyframe timing, motion transitions, and visual effects compositing in After Effects",
+      "Audio sync, color finishing, and export workflow for social video playback",
+    ],
+  },
+
 ];
