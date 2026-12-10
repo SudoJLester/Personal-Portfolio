@@ -1,7 +1,7 @@
 import { useContext } from "react";
 import { ThemeContext } from "../context/ThemeContext";
 
-function ProjectCard({ id, title, category, description, stack, isCompleted, onViewDetails }) {
+function ProjectCard({ id, title, category, description, stack, embedUrl, isCompleted, onViewDetails }) {
   const { theme } = useContext(ThemeContext);
 
   // Inline style because the accent depends on both project status and the live theme.
@@ -18,6 +18,18 @@ function ProjectCard({ id, title, category, description, stack, isCompleted, onV
       </div>
       <p className="project-meta">{category}</p>
       <p>{description}</p>
+      {embedUrl && (
+        <div className="video-embed">
+          <iframe
+            src={embedUrl}
+            title={`${title} video preview`}
+            width="560"
+            height="314"
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            allowFullScreen
+          />
+        </div>
+      )}
       <ul className="tag-list" aria-label={`Tools used in ${title}`}>
         {stack.map((tool) => (
           <li key={tool}>{tool}</li>
