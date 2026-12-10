@@ -96,7 +96,7 @@ export const projects = [
     isCompleted: true,
     description: "Music-tracking web application converted from a USERDES UI/UX prototype into a modular React and Tailwind CSS app.",
     stack: ["React", "Vite", "Tailwind CSS"],
-    projectUrl: "https://github.com/Lestercoding/SCROBBL",
+    projectUrl: "https://github.com/SudoJLester/Personal-Portfolio",
     linkLabel: "GitHub Repo",
     highlights: [
       "Converted static USERDES prototype screens into reusable, normalized React components",
