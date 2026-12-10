@@ -1,10 +1,6 @@
-import { useContext } from "react";
-import { ThemeContext } from "../context/ThemeContext";
-
-function ProjectCard({ id, title, category, description, stack, embedUrl, isCompleted, onViewDetails }) {
+function ProjectCard({ id, title, category, description, stack, videoUrl, isCompleted, onViewDetails }) {
   const { theme } = useContext(ThemeContext);
 
-  // Inline style because the accent depends on both project status and the live theme.
   const ongoingAccent = theme === "dark" ? "#7fa6d6" : "#003366";
   const cardStyle = { borderLeft: `4px solid ${isCompleted ? "#f2a900" : ongoingAccent}` };
 
@@ -18,28 +14,35 @@ function ProjectCard({ id, title, category, description, stack, embedUrl, isComp
       </div>
       <p className="project-meta">{category}</p>
       <p>{description}</p>
-      {embedUrl && (
-        <div className="video-embed">
-          <iframe
-            src={embedUrl}
-            title={`${title} video preview`}
-            width="560"
-            height="314"
-            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-            allowFullScreen
-          />
-        </div>
-      )}
+
       <ul className="tag-list" aria-label={`Tools used in ${title}`}>
         {stack.map((tool) => (
           <li key={tool}>{tool}</li>
         ))}
       </ul>
-      <button type="button" className="btn" aria-label={`See highlights for ${title}`} onClick={() => onViewDetails(id)}>
-        See highlights
-      </button>
+
+      <div className="project-actions">
+        <button
+          type="button"
+          className="btn"
+          aria-label={`See highlights for ${title}`}
+          onClick={() => onViewDetails(id)}
+        >
+          See highlights
+        </button>
+
+        {videoUrl && (
+          <a
+            href={videoUrl}
+            className="btn btn--secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`View sample work for ${title} (opens in a new tab)`}
+          >
+            Sample Work
+          </a>
+        )}
+      </div>
     </article>
   );
 }
-
-export default ProjectCard;

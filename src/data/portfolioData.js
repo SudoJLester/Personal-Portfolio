@@ -51,10 +51,10 @@ export const projects = [
   },
   {
     id: "lockedin",
-    title: "LockedIn Static Portfolio",
+    title: "LockedIn Static Web Portfolio",
     category: "Web & Cloud",
     isCompleted: true,
-    description: "Baseline multi-page HTML5 and CSS3 personal website that this React version replaces.",
+    description: "A basic multi-page HTML5 and CSS3 personal website that this React version replaces.",
     stack: ["HTML5", "CSS3"],
     highlights: [
       "Three pages: Profile, Skills and Experience, Interests and Projects",
@@ -82,11 +82,42 @@ export const projects = [
     isCompleted: true,
     description: "Motion graphics, keyframe animation, and compositing edit produced in Adobe After Effects.",
     stack: ["After Effects", "Premiere Pro", "Motion Graphics"],
-    embedUrl: "https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2327700767757737%2F&show_text=false&width=560&t=0",
+    videoUrl: "https://www.facebook.com/reel/2327700767757737/",
+    highlights: [
+      "Keyframe timing, motion transitions, and visual effects compositing in After Effects",
+      "Audio sync, color finishing, and export workflow for social video playback",
+  ],
+},
+  {
+    id: "scrobbl",
+    title: "SCROBBL Music Tracker",
+    category: "Web & UI/UX",
+    isCompleted: true,
+    description: "Music-tracking web application converted from a USERDES UI/UX prototype into a modular React and Tailwind CSS app.",
+    stack: ["React", "Vite", "Tailwind CSS"],
+    projectUrl: "https://github.com/Lestercoding/SCROBBL",
+    linkLabel: "GitHub Repo",
+    highlights: [
+      "Converted static USERDES prototype screens into reusable, normalized React components",
+      "Interactive dashboard panels, clickable album and track views, and responsive profile banners",
+      "Structured repository workflow with clean modular file organization",
+    ],
+  },
+  {
+    id: "after-effects",
+    title: "Adobe After Effects Motion Project",
+    category: "Media & Post-Production",
+    isCompleted: true,
+    description: "Motion graphics, keyframe animation, and compositing edit produced in Adobe After Effects.",
+    stack: ["After Effects", "Premiere Pro", "Motion Graphics"],
+    projectUrl: "https://www.facebook.com/reel/2327700767757737/",
+    linkLabel: "Sample Work",
     highlights: [
       "Keyframe timing, motion transitions, and visual effects compositing in After Effects",
       "Audio sync, color finishing, and export workflow for social video playback",
     ],
   },
+
+
 
 ];
