@@ -1,0 +1,15 @@
+$apc-blue: #003366;
+$apc-gold: #f2a900;
+$mobile-breakpoint: 768px;
+
+.apc-banner {
+  background: linear-gradient(90deg, #001f3f 0%, $apc-blue 50%, #001f3f 100%);
+  color: $apc-gold;
+  padding: 0.55rem 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(242, 169, 0, 0.35);
+}
